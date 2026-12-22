@@ -1,0 +1,45 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Database and user data
+*.db
+*.sqlite
+*.sqlite3
+uploads/
+processed/
+preprocessing_output/
+
+# Temporary files
+*.bak
+
+# Old backups and submission copy
+backup_before_preprocessing_integration/
+DermAI_W2.3_Submission/
+
+# Test files and archives
+*.zip
+corrupt_test.png
+oversized_test.png
+test_unsupported.txt
+unsupported_test.bmp
+
+# Test files and archives
+*.zip
+corrupt_test.png
+oversized_test.png
+test_unsupported.txt
+unsupported_test.bmp
